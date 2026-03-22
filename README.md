@@ -1,18 +1,18 @@
-# Hi there 👋, I'm Sakshi
+# Hi there 👋, I'm Sakshi Panchal
 
-💻 Computer Science Student | Future Developer
-🌱 Exploring tech, one concept at a time
-⚡ Curious mind with a love for solving problems
+💻 Computer Science Student | Future Developer <br>
+🌱 Exploring tech, one concept at a time <br>
+⚡ Curious mind with a love for solving problems <br>
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Computer Science student
-* 💡 Building a strong foundation in development
-* 🌱 Currently exploring AI & Machine Learning
-* 🧠 Consistently learning and improving
-* 🎯 Aspiring to become a proficient developer in AI-driven technologies
+🎓 Computer Science student <br>
+💡 Building a strong foundation in development <br>
+🌱 Currently exploring AI & Machine Learning <br>
+🧠 Consistently learning and improving <br>
+🎯 Aspiring to become a proficient developer in AI-driven technologies
 
 
 ---

@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Sakshi Panchal
 
-💻 Computer Science Student | Future Developer <br>
+💻 Computer Science Student <br>
 🌱 Exploring tech, one concept at a time <br>
 ⚡ Curious mind with a love for solving problems <br>
 
